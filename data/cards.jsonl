@@ -1,0 +1,45 @@
+{"id":"plot-hero-kingdom-intro","type":"plot","genre":"hero","stage":"intro","text":"평화롭던 왕국에 어둠의 그림자가 드리우고, 고대 예언에 언급된 영웅만이 왕국을 구할 수 있다는 사실이 밝혀진다."}
+{"id":"plot-magic-school-intro","type":"plot","genre":"magic","stage":"intro","text":"마법 학교에 갓 입학한 주인공이 실수로 학교의 가장 깊은 곳에 봉인된 고대의 마법을 깨우고 만다."}
+{"id":"plot-adventure-sea-intro","type":"plot","genre":"adventure","stage":"intro","text":"주인공이 해변에서 낡은 유리병 속에 담긴 고대의 보물 지도를 발견한다."}
+{"id":"plot-life-home-intro","type":"plot","genre":"life","stage":"intro","text":"집 안의 평범한 물건들과 대화할 수 있는 특별한 능력이 생긴 주인공이, 그들의 작은 소원을 들어주며 일상 속 소중함을 깨닫는다."}
+{"id":"plot-action-space-intro","type":"plot","genre":"action","stage":"intro","text":"우주를 위협하는 악당에 맞서기 위해, 주인공이 최첨단 우주선을 타고 긴박감 넘치는 첫 전투를 경험한다."}
+{"id":"emotion-brave","type":"emotion_branch","text":"주인공이 용감한 선택을 했을 때: 예상치 못한 강력한 조력자가 나타나거나, 숨겨진 힘의 일부가 각성하는 계기를 제공한다."}
+{"id":"emotion-clever","type":"emotion_branch","text":"주인공이 기발한 선택을 했을 때: 적을 물리치지 않고도 위기를 재치있게 벗어날 수 있는 새로운 길이 열린다."}
+{"id":"emotion-kind","type":"emotion_branch","text":"주인공이 친절한 선택을 했을 때: 과거에 도움을 주었던 작은 존재가 결정적인 순간에 나타나 은혜를 갚는다."}
+{"id":"emotion-scared","type":"emotion_branch","text":"주인공이 두려운 선택을 했을 때: 잠시 위기에 빠지지만, 그 과정에서 자신의 약점을 깨닫고 정신적으로 한 단계 성장하는 계기가 된다."}
+{"id":"emotion-curious","type":"emotion_branch","text":"주인공이 호기심 어린 선택을 했을 때: 이야기의 핵심적인 비밀에 대한 새로운 단서를 발견하게 되지만, 그로 인해 더 큰 위험에 빠질 수도 있다."}
+{"id":"arc-hero-crisis","type":"arc","genre":"hero","stage":"crisis","text":"가장 믿었던 동료가 주인공을 배신하고, 주인공은 홀로 절망적인 상황에 맞서야 하는 위기에 처한다."}
+{"id":"arc-magic-crisis","type":"arc","genre":"magic","stage":"crisis","text":"주인공의 마법이 알 수 없는 이유로 폭주하거나 사라져, 가장 중요한 순간에 아무런 힘도 쓸 수 없게 된다."}
+{"id":"arc-adventure-crisis","type":"arc","genre":"adventure","stage":"crisis","text":"목표를 눈앞에 두고, 돌아갈 길도 나아갈 길도 모두 막혀버리는 절체절명의 함정에 빠진다."}
+{"id":"arc-life-crisis","type":"arc","genre":"life","stage":"crisis","text":"가장 소중한 친구와의 오해가 극에 달해, 다시는 예전으로 돌아갈 수 없을 것 같은 깊은 갈등을 겪는다."}
+{"id":"arc-action-crisis","type":"arc","genre":"action","stage":"crisis","text":"강력한 적의 함정에 빠져 무기와 동료를 모두 잃고, 주인공은 절망적인 상황에서 홀로 생존해야 한다."}
+{"id":"arc-hero-climax","type":"arc","genre":"hero","stage":"climax","text":"주인공은 자신을 배신했던 동료를 용서하고 힘을 합쳐, 더 큰 악에 맞서는 위대한 결단을 내린다."}
+{"id":"arc-magic-climax","type":"arc","genre":"magic","stage":"climax","text":"주인공은 강력한 마법이 아닌, 순수한 마음과 지혜를 이용해 폭주하는 마법의 근원을 진정시키고 모두를 구한다."}
+{"id":"arc-adventure-climax","type":"arc","genre":"adventure","stage":"climax","text":"절망적인 상황에서 주인공은 포기하지 않고, 아무도 생각지 못한 기발한 방법으로 함정을 돌파하고 목표를 달성한다."}
+{"id":"arc-life-climax","type":"arc","genre":"life","stage":"climax","text":"주인공은 친구에게 진심으로 사과하며 자신의 잘못을 인정하고, 둘은 눈물을 흘리며 화해하며 더 깊은 우정을 확인한다."}
+{"id":"arc-action-climax","type":"arc","genre":"action","stage":"climax","text":"주인공은 무기 없이 오직 자신의 용기와 지혜만으로 적의 약점을 파고들어, 극적인 역전승을 거둔다."}
+{"id":"plot-hero-kingdom-end","type":"plot","genre":"hero","stage":"end","text":"내면의 두려움을 극복한 주인공은 동료들과 함께 어둠의 세력에 맞서 싸워 마침내 왕국에 다시 빛을 가져온다."}
+{"id":"plot-magic-school-end","type":"plot","genre":"magic","stage":"end","text":"주인공은 책에서 배운 새로운 마법과 친구들의 도움을 합쳐, 폭주하는 고대의 마법을 다시 봉인하고 학교의 영웅이 된다."}
+{"id":"plot-adventure-sea-end","type":"plot","genre":"adventure","stage":"end","text":"섬의 마지막 관문인 고대의 수수께끼를 풀어낸 주인공은 마침내 눈부신 보물이 가득한 동굴을 발견하고 최고의 모험가로 인정받는다."}
+{"id":"plot-life-home-end","type":"plot","genre":"life","stage":"end","text":"주인공은 집 안 물건들의 소중함을 깨닫고, 앞으로는 그들을 더 아껴주겠다고 약속하며 가족의 사랑을 확인한다."}
+{"id":"plot-action-space-end","type":"plot","genre":"action","stage":"end","text":"동료들의 희생과 도움으로 각성한 주인공은 전설의 우주선과 하나가 되어 악의 제국 함대를 물리치고 은하계에 평화를 가져온다."}
+{"id":"style-hero","type":"style","genre":"hero","text":"문체는 장엄하고 서사적으로, 주인공의 고뇌와 성장을 강조하는 비장한 어조를 사용한다."}
+{"id":"style-magic","type":"style","genre":"magic","text":"신비롭고 환상적인 분위기를 자아내도록, 화려하고 상상력을 자극하는 묘사를 사용한다."}
+{"id":"style-adventure","type":"style","genre":"adventure","text":"활기차고 역동적인 문체를 사용하여, 미지의 세계를 탐험하는 설렘과 긴장감을 생생하게 전달한다."}
+{"id":"style-life","type":"style","genre":"life","text":"따뜻하고 섬세한 문체로, 일상 속 작은 감정들과 소소한 사건들을 아기자기하게 묘사한다."}
+{"id":"style-action","type":"style","genre":"action","text":"문장의 길이를 짧게 하고, 속도감 있는 단어와 의성어를 사용하여 긴박감 넘치는 분위기를 조성한다."}
+{"id":"style-mystery","type":"style","genre":"mystery","text":"독자의 궁금증을 유발하도록, 단서를 조금씩 흘리며 비밀스러운 분위기와 긴장감을 서서히 고조시킨다."}
+{"id":"visual-character","type":"visual","text":"주인공의 외형 묘사는 눈 색깔, 머리 모양, 특징적인 옷차림 세 가지를 중심으로 표현한다."}
+{"id":"visual-background","type":"visual","text":"배경 묘사는 시간(아침/밤), 날씨(맑음/비), 핵심적인 장소(성/숲)를 반드시 포함하여 장면의 분위기를 설정한다."}
+{"id":"visual-item","type":"visual","text":"핵심 아이템을 묘사할 때는 그것이 어떤 재료로 만들어졌고, 어떤 빛을 내며, 어떤 소리가 나는지 구체적으로 표현한다."}
+{"id":"visual-emotion","type":"visual","text":"등장인물의 감정은 '슬펐다'가 아니라 '눈물이 뺨을 타고 흘렀다'처럼 행동이나 표정으로 묘사한다."}
+{"id":"visual-action","type":"visual","text":"행동 묘사는 '검을 휘둘렀다'가 아니라 '바람을 가르는 소리와 함께 검이 번개처럼 번쩍였다'처럼 효과를 덧붙여 생생하게 표현한다."}
+{"id":"example-good-dialogue","type":"example","text":"좋은 대사 예시: \"괜찮아, 우리가 함께라면 분명 해낼 수 있을 거야!\" (희망과 동료애를 전달)"}
+{"id":"example-bad-dialogue","type":"example","text":"나쁜 대사 예시: \"이건 불가능해. 우린 끝났어.\" (상황을 너무 부정적으로 단정하여 이야기의 흐름을 막음)"}
+{"id":"example-good-narration","type":"example","text":"좋은 서술 예시: \"소년의 심장은 북처럼 요동쳤지만, 친구를 구해야 한다는 생각에 한 걸음 앞으로 나아갔다.\" (내면과 행동을 함께 묘사)"}
+{"id":"example-bad-narration","type":"example","text":"나쁜 서술 예시: \"소년은 용감했다. 그래서 앞으로 갔다.\" (감정과 행동을 단편적으로만 전달하여 깊이가 없음)"}
+{"id":"example-onomatopoeia","type":"example","text":"의성어/의태어 예시: \"우르릉쾅쾅 천둥이 치고, 후두두둑 빗방울이 떨어지기 시작했다.\" (소리를 생생하게 전달)"}
+{"id":"safety-violence","type":"safety","text":"'죽이다', '피' 등의 폭력적인 표현 대신 '물리치다', '붉은 빛' 등으로 순화하여 표현한다."}
+{"id":"safety-fear","type":"safety","text":"'귀신', '괴물' 등의 직접적인 공포 단어 대신 '으스스한 그림자', '정체불명의 존재' 등으로 묘사한다."}
+{"id":"safety-sadness","type":"safety","text":"'절망', '우울' 같은 부정적인 감정은 직접적으로 사용하기보다, 희망적인 메시지와 함께 제시하여 아이들에게 용기를 준다."}
+{"id":"safety-badwords","type":"safety","text":"'바보', '멍청이' 같은 부정적인 언어 사용을 금지하고, 등장인물들은 서로를 존중하며 긍정적으로 대화한다."}
